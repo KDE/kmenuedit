@@ -31,12 +31,14 @@
 #include "preferencesdlg.h"
 #include "treeview.h"
 
+using namespace Qt::StringLiterals;
+
 KMenuEdit::KMenuEdit()
     : KXmlGuiWindow(nullptr)
 {
     // dbus
     (void)new KmenueditAdaptor(this);
-    QDBusConnection::sessionBus().registerObject(QStringLiteral("/KMenuEdit"), this);
+    QDBusConnection::sessionBus().registerObject(u"/KMenuEdit"_s, this);
 
     m_showHidden = ConfigurationManager::getInstance()->hiddenEntriesVisible();
 
@@ -68,7 +70,7 @@ void KMenuEdit::setupActions()
                                           " You can show it again by typing %1.",
                                           accel),
                                      i18n("Hide menu bar"),
-                                     QStringLiteral("HideMenuBarWarning"));
+                                     u"HideMenuBarWarning"_s);
         }
 
         menuBar()->setVisible(newVisibility);
@@ -81,7 +83,7 @@ void KMenuEdit::setupActions()
     hamburgerMenu->setShowMenuBarAction(showMenuBarAction);
 
     connect(hamburgerMenu, &KHamburgerMenu::aboutToShowMenu, this, [this]() {
-        auto hamburgerMenu = actionCollection()->action(QStringLiteral("hamburger_menu"));
+        auto hamburgerMenu = actionCollection()->action(u"hamburger_menu"_s);
 
         auto menu = hamburgerMenu->menu();
         if (!menu) {
@@ -104,7 +106,7 @@ void KMenuEdit::setupActions()
         menu->addAction(actionCollection()->action(OPEN_CONTAINING_FOLDER_ACTION_NAME));
         menu->addAction(actionCollection()->action(PROPERTIES_ACTION_NAME));
         menu->addSeparator();
-        menu->addAction(actionCollection()->action(QStringLiteral("restore_system_menu")));
+        menu->addAction(actionCollection()->action(u"restore_system_menu"_s));
         menu->addSeparator();
         const QList<KToolBar *> toolBarList = toolBars();
 
@@ -115,32 +117,32 @@ void KMenuEdit::setupActions()
 
     // File menu
     QAction *action = actionCollection()->addAction(NEW_SUBMENU_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("menu_new")));
+    action->setIcon(QIcon::fromTheme(u"menu_new"_s));
     action->setText(i18n("&New Submenu..."));
     actionCollection()->setDefaultShortcut(action, QKeySequence(Qt::CTRL | Qt::SHIFT | Qt::Key_N));
     action = actionCollection()->addAction(NEW_ITEM_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("document-new")));
+    action->setIcon(QIcon::fromTheme(u"document-new"_s));
     action->setText(i18n("New &Item..."));
     actionCollection()->setDefaultShortcuts(action, KStandardShortcut::openNew());
     action = actionCollection()->addAction(NEW_SEPARATOR_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("menu_new_sep")));
+    action->setIcon(QIcon::fromTheme(u"menu_new_sep"_s));
     action->setText(i18n("New S&eparator"));
     actionCollection()->setDefaultShortcut(action, QKeySequence(Qt::CTRL | Qt::Key_I));
 
     // File actions menu
     action = actionCollection()->addAction(COPY_FILEPATH_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("edit-copy-path")));
+    action->setIcon(QIcon::fromTheme(u"edit-copy-path"_s));
     action->setText(i18nc("@action:inmenu", "Copy Location"));
     action = actionCollection()->addAction(OPEN_CONTAINING_FOLDER_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("document-open-folder")));
+    action->setIcon(QIcon::fromTheme(u"document-open-folder"_s));
     action->setText(i18nc("@action:inmenu", "&Open Containing Folder"));
     action = actionCollection()->addAction(PROPERTIES_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("document-properties")));
+    action->setIcon(QIcon::fromTheme(u"document-properties"_s));
     action->setText(i18nc("@action:inmenu", "Properties"));
     actionCollection()->setDefaultShortcuts(action, {Qt::ALT | Qt::Key_Return, Qt::ALT | Qt::Key_Enter});
 
     // "new" menu
-    KActionMenu *newMenu = new KActionMenu(QIcon::fromTheme(QStringLiteral("list-add-symbolic")), i18n("&New"), this);
+    KActionMenu *newMenu = new KActionMenu(QIcon::fromTheme(u"list-add-symbolic"_s), i18n("&New"), this);
     newMenu->setPopupMode(QToolButton::InstantPopup);
     newMenu->addAction(actionCollection()->action(NEW_ITEM_ACTION_NAME));
     newMenu->addAction(actionCollection()->action(NEW_SUBMENU_ACTION_NAME));
@@ -148,7 +150,7 @@ void KMenuEdit::setupActions()
     actionCollection()->addAction(NEW_ACTION_NAME, newMenu);
 
     // "sort selection" menu
-    KActionMenu *sortMenu = new KActionMenu(QIcon::fromTheme(QStringLiteral("view-sort-ascending")), i18n("&Sort"), this);
+    KActionMenu *sortMenu = new KActionMenu(QIcon::fromTheme(u"view-sort-ascending"_s), i18n("&Sort"), this);
     sortMenu->setPopupMode(QToolButton::InstantPopup);
     actionCollection()->addAction(SORT_ACTION_NAME, sortMenu);
     action = actionCollection()->addAction(SORT_BY_NAME_ACTION_NAME);
@@ -167,10 +169,10 @@ void KMenuEdit::setupActions()
 
     // move up/down
     action = actionCollection()->addAction(MOVE_UP_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("go-up")));
+    action->setIcon(QIcon::fromTheme(u"go-up"_s));
     action->setText(i18n("Move &Up"));
     action = actionCollection()->addAction(MOVE_DOWN_ACTION_NAME);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("go-down")));
+    action->setIcon(QIcon::fromTheme(u"go-down"_s));
     action->setText(i18n("Move &Down"));
 
     actionCollection()->addAction(KStandardActions::Save, this, &KMenuEdit::slotSave);
@@ -180,8 +182,8 @@ void KMenuEdit::setupActions()
     actionCollection()->addAction(KStandardActions::Paste);
 
     action = new QAction(i18n("Restore to System Menu"), this);
-    action->setIcon(QIcon::fromTheme(QStringLiteral("edit-reset-symbolic")));
-    actionCollection()->addAction(QStringLiteral("restore_system_menu"), action);
+    action->setIcon(QIcon::fromTheme(u"edit-reset-symbolic"_s));
+    actionCollection()->addAction(u"restore_system_menu"_s, action);
     connect(action, &QAction::triggered, this, &KMenuEdit::slotRestoreMenu);
 
     KStandardActions::preferences(this, &KMenuEdit::slotConfigure, actionCollection());
@@ -284,14 +286,14 @@ void KMenuEdit::slotChangeView()
     delete m_actionDelete;
 
     m_actionDelete = actionCollection()->addAction(DELETE_ACTION_NAME);
-    m_actionDelete->setIcon(QIcon::fromTheme(QStringLiteral("edit-delete")));
+    m_actionDelete->setIcon(QIcon::fromTheme(u"edit-delete"_s));
     m_actionDelete->setText(i18n("&Delete"));
     actionCollection()->setDefaultShortcut(m_actionDelete, QKeySequence(Qt::Key_Delete));
 
     if (!m_splitter) {
         setupView();
     }
-    setupGUI(KXmlGuiWindow::ToolBar | Keys | Save | Create, QStringLiteral("kmenueditui.rc"));
+    setupGUI(KXmlGuiWindow::ToolBar | Keys | Save | Create, u"kmenueditui.rc"_s);
 
     m_tree->setViewMode(m_showHidden);
     m_basicTab->updateHiddenEntry(m_showHidden);

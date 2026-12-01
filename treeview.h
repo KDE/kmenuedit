@@ -28,25 +28,30 @@ class MenuEntryInfo;
 class MenuSeparatorInfo;
 class QKeySequence;
 
-static const QString SAVE_ACTION_NAME = QStringLiteral("file_save");
-static const QString NEW_ACTION_NAME = QStringLiteral("new");
-static const QString NEW_ITEM_ACTION_NAME = QStringLiteral("new_item");
-static const QString NEW_SUBMENU_ACTION_NAME = QStringLiteral("new_submenu");
-static const QString NEW_SEPARATOR_ACTION_NAME = QStringLiteral("new_separator");
-static const QString COPY_FILEPATH_ACTION_NAME = QStringLiteral("file_copy_filepath");
-static const QString OPEN_CONTAINING_FOLDER_ACTION_NAME = QStringLiteral("file_open_containing_folder");
-static const QString PROPERTIES_ACTION_NAME = QStringLiteral("file_properties");
-static const QString CUT_ACTION_NAME = QStringLiteral("edit_cut");
-static const QString COPY_ACTION_NAME = QStringLiteral("edit_copy");
-static const QString PASTE_ACTION_NAME = QStringLiteral("edit_paste");
-static const QString DELETE_ACTION_NAME = QStringLiteral("delete");
-static const QString SORT_ACTION_NAME = QStringLiteral("sort");
-static const QString SORT_BY_NAME_ACTION_NAME = QStringLiteral("sort_by_name");
-static const QString SORT_BY_DESCRIPTION_ACTION_NAME = QStringLiteral("sort_by_description");
-static const QString SORT_ALL_BY_NAME_ACTION_NAME = QStringLiteral("sort_all_by_name");
-static const QString SORT_ALL_BY_DESCRIPTION_ACTION_NAME = QStringLiteral("sort_all_by_description");
-static const QString MOVE_UP_ACTION_NAME = QStringLiteral("move_up");
-static const QString MOVE_DOWN_ACTION_NAME = QStringLiteral("move_down");
+namespace
+{
+using namespace Qt::StringLiterals;
+
+static const QString SAVE_ACTION_NAME = u"file_save"_s;
+static const QString NEW_ACTION_NAME = u"new"_s;
+static const QString NEW_ITEM_ACTION_NAME = u"new_item"_s;
+static const QString NEW_SUBMENU_ACTION_NAME = u"new_submenu"_s;
+static const QString NEW_SEPARATOR_ACTION_NAME = u"new_separator"_s;
+static const QString COPY_FILEPATH_ACTION_NAME = u"file_copy_filepath"_s;
+static const QString OPEN_CONTAINING_FOLDER_ACTION_NAME = u"file_open_containing_folder"_s;
+static const QString PROPERTIES_ACTION_NAME = u"file_properties"_s;
+static const QString CUT_ACTION_NAME = u"edit_cut"_s;
+static const QString COPY_ACTION_NAME = u"edit_copy"_s;
+static const QString PASTE_ACTION_NAME = u"edit_paste"_s;
+static const QString DELETE_ACTION_NAME = u"delete"_s;
+static const QString SORT_ACTION_NAME = u"sort"_s;
+static const QString SORT_BY_NAME_ACTION_NAME = u"sort_by_name"_s;
+static const QString SORT_BY_DESCRIPTION_ACTION_NAME = u"sort_by_description"_s;
+static const QString SORT_ALL_BY_NAME_ACTION_NAME = u"sort_all_by_name"_s;
+static const QString SORT_ALL_BY_DESCRIPTION_ACTION_NAME = u"sort_all_by_description"_s;
+static const QString MOVE_UP_ACTION_NAME = u"move_up"_s;
+static const QString MOVE_DOWN_ACTION_NAME = u"move_down"_s;
+}
 
 class TreeItem : public QTreeWidgetItem
 {

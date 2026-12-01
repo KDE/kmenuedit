@@ -17,15 +17,17 @@
 #include <QApplication>
 #include <QCommandLineParser>
 
+using namespace Qt::StringLiterals;
+
 class KMenuApplication : public QApplication
 {
 public:
     KMenuApplication(int &argc, char **argv)
         : QApplication(argc, argv)
     {
-        QCoreApplication::setApplicationName(QStringLiteral("kmenuedit"));
-        QCoreApplication::setApplicationVersion(QStringLiteral(PROJECT_VERSION));
-        QCoreApplication::setOrganizationDomain(QStringLiteral("kde.org"));
+        QCoreApplication::setApplicationName(u"kmenuedit"_s);
+        QCoreApplication::setApplicationVersion(QString::fromLatin1(PROJECT_VERSION));
+        QCoreApplication::setOrganizationDomain(u"kde.org"_s);
         QApplication::setApplicationDisplayName(i18n("KDE Menu Editor"));
     }
 };
@@ -35,16 +37,16 @@ int main(int argc, char **argv)
     KMenuApplication app(argc, argv);
     KLocalizedString::setApplicationDomain(QByteArrayLiteral("kmenuedit"));
 
-    KAboutData aboutData(QStringLiteral("kmenuedit"),
+    KAboutData aboutData(u"kmenuedit"_s,
                          i18n("KDE Menu Editor"),
-                         QStringLiteral(PROJECT_VERSION),
+                         QString::fromLatin1(PROJECT_VERSION),
                          i18n("KDE menu editor"),
                          KAboutLicense::GPL,
                          i18n("(C) 2000-2003, Waldo Bastian, Raffaele Sandrini, Matthias Elter"));
-    aboutData.addAuthor(i18n("Waldo Bastian"), i18n("Maintainer"), QStringLiteral("bastian@kde.org"));
-    aboutData.addAuthor(i18n("Raffaele Sandrini"), i18n("Previous Maintainer"), QStringLiteral("sandrini@kde.org"));
-    aboutData.addAuthor(i18n("Matthias Elter"), i18n("Original Author"), QStringLiteral("elter@kde.org"));
-    aboutData.addAuthor(i18n("Montel Laurent"), QString(), QStringLiteral("montel@kde.org"));
+    aboutData.addAuthor(i18n("Waldo Bastian"), i18n("Maintainer"), u"bastian@kde.org"_s);
+    aboutData.addAuthor(i18n("Raffaele Sandrini"), i18n("Previous Maintainer"), u"sandrini@kde.org"_s);
+    aboutData.addAuthor(i18n("Matthias Elter"), i18n("Original Author"), u"elter@kde.org"_s);
+    aboutData.addAuthor(i18n("Montel Laurent"), QString(), u"montel@kde.org"_s);
     KAboutData::setApplicationData(aboutData);
     KCrash::initialize();
     KDBusService service(KDBusService::Unique);
@@ -52,14 +54,14 @@ int main(int argc, char **argv)
     QCommandLineParser parser;
     parser.setApplicationDescription(i18n("KDE Menu Editor"));
     parser.addPositionalArgument(
-        QStringLiteral("entry"),
+        u"entry"_s,
         i18n("Entry and/or menu to select, e.g. \"org.kde.dolphin.desktop\", \"Utilties/org.kde.kwrite.desktop\", \"Education/Mathematics\""),
-        QStringLiteral("[entry]"));
+        u"[entry]"_s);
     aboutData.setupCommandLine(&parser);
     parser.process(app);
     aboutData.processCommandLine(&parser);
 
-    QApplication::setWindowIcon(QIcon::fromTheme(QStringLiteral("kmenuedit")));
+    QApplication::setWindowIcon(QIcon::fromTheme(u"kmenuedit"_s));
     auto *menuEdit = new KMenuEdit();
 
     auto useArgs = [menuEdit](const QCommandLineParser &parser) {
@@ -67,19 +69,19 @@ int main(int argc, char **argv)
         if (!args.isEmpty()) {
             const QString &arg = args.first();
 
-            if (!arg.endsWith(QStringLiteral(".desktop"))) {
+            if (!arg.endsWith(u".desktop"_s)) {
                 // No entry, so this must be a menu
                 menuEdit->selectMenu(arg);
             } else {
                 // Entry, might include menu
-                int index = arg.lastIndexOf(QStringLiteral("/"));
+                int index = arg.lastIndexOf(u"/"_s);
 
                 if (index != -1) {
                     // This entry has a menu, so select it
                     menuEdit->selectMenu(arg.first(index));
                 } else {
                     // No menu, so select root
-                    menuEdit->selectMenu(QStringLiteral("/"));
+                    menuEdit->selectMenu(u"/"_s);
                 }
 
                 // Select the entry

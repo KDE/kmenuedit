@@ -13,13 +13,15 @@
 #include <KGlobalAccel>
 #include <KLocalizedString>
 
+using namespace Qt::StringLiterals;
+
 void GlobalAccel::changeMenuEntryShortcut(const KService::Ptr &service, const QKeySequence &shortcut)
 {
     if (!service) {
         return;
     }
 
-    const QString desktopFile = QStringLiteral("%1.desktop").arg(service->desktopEntryName());
+    const QString desktopFile = u"%1.desktop"_s.arg(service->desktopEntryName());
 
     // if the component doesn't exist already, and we don't want any shortcuts, don't create one
     if (!KGlobalAccel::isComponentActive(desktopFile) && shortcut.isEmpty()) {
@@ -27,13 +29,13 @@ void GlobalAccel::changeMenuEntryShortcut(const KService::Ptr &service, const QK
     }
 
     if (!KGlobalAccel::isComponentActive(desktopFile)) {
-        const QString destination = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/kglobalaccel/") + desktopFile;
+        const QString destination = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + u"/kglobalaccel/"_s + desktopFile;
         QFile::copy(service->entryPath(), destination);
     }
     QAction action(i18n("Launch %1", service->name()));
     action.setProperty("componentName", desktopFile);
     action.setProperty("componentDisplayName", service->name());
-    action.setObjectName(QStringLiteral("_launch"));
+    action.setObjectName(u"_launch"_s);
     // Make sure that the action is marked active
     KGlobalAccel::self()->setShortcut(&action, {shortcut});
     action.setProperty("isConfigurationAction", true);
@@ -42,8 +44,8 @@ void GlobalAccel::changeMenuEntryShortcut(const KService::Ptr &service, const QK
 
 QKeySequence GlobalAccel::getMenuEntryShortcut(const KService::Ptr &service)
 {
-    const QString desktopFile = QStringLiteral("%1.desktop").arg(service->desktopEntryName());
-    const QList<QKeySequence> shortcut = KGlobalAccel::self()->globalShortcut(desktopFile, QStringLiteral("_launch"));
+    const QString desktopFile = u"%1.desktop"_s.arg(service->desktopEntryName());
+    const QList<QKeySequence> shortcut = KGlobalAccel::self()->globalShortcut(desktopFile, u"_launch"_s);
     if (!shortcut.isEmpty()) {
         return shortcut[0];
     }

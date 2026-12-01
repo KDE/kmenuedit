@@ -46,6 +46,8 @@
 #include "menufile.h"
 #include "menuinfo.h"
 
+using namespace Qt::StringLiterals;
+
 #define MOVE_FOLDER 'M'
 #define COPY_FOLDER 'C'
 #define MOVE_FILE 'm'
@@ -283,8 +285,7 @@ TreeView::TreeView(KActionCollection *ac, QWidget *parent)
         itemSelected(currentItem());
     });
 
-    m_menuFile = new MenuFile(QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) + QStringLiteral("/menus/") +
-                              QStringLiteral("applications-kmenuedit.menu"));
+    m_menuFile = new MenuFile(QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) + u"/menus/"_s + u"applications-kmenuedit.menu"_s);
     m_rootFolder = new MenuFolderInfo;
     m_separator = new MenuSeparatorInfo;
 }
@@ -420,9 +421,9 @@ TreeItem *TreeView::createTreeItem(TreeItem *parent, QTreeWidgetItem *after, Men
 
     if (m_detailedMenuEntries && entryInfo->description.length() != 0) {
         if (m_detailedEntriesNamesFirst) {
-            name = entryInfo->caption + QStringLiteral(" (") + entryInfo->description + QLatin1Char(')');
+            name = entryInfo->caption + u" ("_s + entryInfo->description + QLatin1Char(')');
         } else {
-            name = entryInfo->description + QStringLiteral(" (") + entryInfo->caption + QLatin1Char(')');
+            name = entryInfo->description + u" ("_s + entryInfo->caption + QLatin1Char(')');
         }
     } else {
         name = entryInfo->caption;
@@ -687,9 +688,9 @@ void TreeView::currentDataChanged(MenuEntryInfo *entryInfo)
 
     if (m_detailedMenuEntries && !entryInfo->description.isEmpty()) {
         if (m_detailedEntriesNamesFirst) {
-            name = entryInfo->caption + QStringLiteral(" (") + entryInfo->description + QLatin1Char(')');
+            name = entryInfo->caption + u" ("_s + entryInfo->description + QLatin1Char(')');
         } else {
-            name = entryInfo->description + QStringLiteral(" (") + entryInfo->caption + QLatin1Char(')');
+            name = entryInfo->description + u" ("_s + entryInfo->caption + QLatin1Char(')');
         }
     } else {
         name = entryInfo->caption;
@@ -739,7 +740,7 @@ static QString createDesktopFile(const QString &file, QString *menuId, QStringLi
     QString base = file.mid(file.lastIndexOf(QLatin1Char('/')) + 1);
     base = base.left(base.lastIndexOf(QLatin1Char('.')));
 
-    const QRegularExpression re(QStringLiteral("(.*)(?=-\\d+)"));
+    const QRegularExpression re(u"(.*)(?=-\\d+)"_s);
     const QRegularExpressionMatch match = re.match(base);
     base = match.hasMatch() ? match.captured(1) : base;
 
@@ -768,20 +769,20 @@ static QString createDirectoryFile(const QString &file, QStringList *excludeList
     int i = 1;
     while (true) {
         if (i == 1) {
-            result = base + QStringLiteral(".directory");
+            result = base + u".directory"_s;
         } else {
-            result = base + QStringLiteral("-%1.directory").arg(i);
+            result = base + u"-%1.directory"_s.arg(i);
         }
 
         if (!excludeList->contains(result)) {
-            if (QStandardPaths::locate(QStandardPaths::GenericDataLocation, QStringLiteral("desktop-directories/") + result).isEmpty()) {
+            if (QStandardPaths::locate(QStandardPaths::GenericDataLocation, u"desktop-directories/"_s + result).isEmpty()) {
                 break;
             }
         }
         i++;
     }
     excludeList->append(result);
-    result = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/desktop-directories/") + result;
+    result = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + u"/desktop-directories/"_s + result;
     return result;
 }
 
@@ -816,7 +817,7 @@ bool TreeView::dropMimeData(QTreeWidgetItem *item, int index, const QMimeData *d
         }
     }
 
-    QString folder = parentItem ? parentItem->directory() : QStringLiteral("/");
+    QString folder = parentItem ? parentItem->directory() : u"/"_s;
     MenuFolderInfo *parentFolderInfo = parentItem ? parentItem->folderInfo() : m_rootFolder;
     // qCDebug(KMENUEDIT_LOG) << "think we're dropping on" << (parentItem ? parentItem->text(0) : "Top Level") <<  index;
 
@@ -1068,7 +1069,7 @@ void TreeView::newsubmenu()
     folderInfo->caption = parentFolderInfo->uniqueMenuCaption(caption);
     folderInfo->id = m_menuFile->uniqueMenuName(folder, caption, parentFolderInfo->existingMenuIds());
     folderInfo->directoryFile = file;
-    folderInfo->icon = QStringLiteral("package");
+    folderInfo->icon = u"package"_s;
     folderInfo->hidden = false;
     folderInfo->setDirty();
 
@@ -1744,17 +1745,17 @@ static QStringList extractLayout(QTreeWidget *tree, QTreeWidgetItem *parent)
         if (item->isDirectory()) {
             if (firstFolder) {
                 firstFolder = false;
-                layout << QStringLiteral(":M"); // Add new folders here...
+                layout << u":M"_s; // Add new folders here...
             }
             layout << (item->folderInfo()->id);
         } else if (item->isEntry()) {
             if (firstEntry) {
                 firstEntry = false;
-                layout << QStringLiteral(":F"); // Add new entries here...
+                layout << u":F"_s; // Add new entries here...
             }
             layout << (item->entryInfo()->menuId());
         } else {
-            layout << QStringLiteral(":S");
+            layout << u":S"_s;
         }
     }
 
@@ -1807,8 +1808,8 @@ bool TreeView::save()
         KBuildSycocaProgressDialog::rebuildKSycoca(this);
     } else {
         KMessageBox::error(this,
-                           QStringLiteral("<qt>") + i18n("Menu changes could not be saved because of the following problem:") + QStringLiteral("<br><br>")
-                               + m_menuFile->error() + QStringLiteral("</qt>"));
+                           u"<qt>"_s + i18n("Menu changes could not be saved because of the following problem:") + u"<br><br>"_s + m_menuFile->error()
+                               + u"</qt>"_s);
     }
 
     sendReloadMenu();
@@ -1861,20 +1862,20 @@ void TreeView::restoreMenuSystem()
         == KMessageBox::SecondaryAction) {
         return;
     }
-    const QString kmenueditfile = QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) + QStringLiteral("/menus/applications-kmenuedit.menu");
+    const QString kmenueditfile = QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) + u"/menus/applications-kmenuedit.menu"_s;
     if (QFile::exists(kmenueditfile)) {
         if (!QFile::remove(kmenueditfile)) {
             qCWarning(KMENUEDIT_LOG) << "Could not delete " << kmenueditfile;
         }
     }
 
-    const QString xdgappsdir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/applications");
+    const QString xdgappsdir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + u"/applications"_s;
     if (QFileInfo(xdgappsdir).isDir()) {
         if (!QDir(xdgappsdir).removeRecursively()) {
             qCWarning(KMENUEDIT_LOG) << "Could not delete dir :" << xdgappsdir;
         }
     }
-    const QString xdgdesktopdir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/desktop-directories");
+    const QString xdgdesktopdir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + u"/desktop-directories"_s;
     if (QFileInfo(xdgdesktopdir).isDir()) {
         if (!QDir(xdgdesktopdir).removeRecursively()) {
             qCWarning(KMENUEDIT_LOG) << "Could not delete dir :" << xdgdesktopdir;
@@ -1926,7 +1927,7 @@ void TreeView::updateTreeView(bool showHidden)
 
 void TreeView::sendReloadMenu()
 {
-    QDBusMessage message = QDBusMessage::createSignal(QStringLiteral("/kickoff"), QStringLiteral("org.kde.plasma"), QStringLiteral("reloadMenu"));
+    QDBusMessage message = QDBusMessage::createSignal(u"/kickoff"_s, u"org.kde.plasma"_s, u"reloadMenu"_s);
     QDBusConnection::sessionBus().send(message);
 }
 

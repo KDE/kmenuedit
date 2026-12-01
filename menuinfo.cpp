@@ -18,6 +18,8 @@
 #include "globalaccel.h"
 #include "menufile.h"
 
+using namespace Qt::StringLiterals;
+
 //
 // MenuFolderInfo
 //
@@ -97,7 +99,7 @@ void MenuFolderInfo::take(MenuEntryInfo *entry)
 
 QString uniqueCaption(const QString &caption)
 {
-    static const QRegularExpression re(QStringLiteral("(.*)(?=-\\d+)"));
+    static const QRegularExpression re(u"(.*)(?=-\\d+)"_s);
     const QRegularExpressionMatch match = re.match(caption);
     return match.hasMatch() ? match.captured(1) : caption;
 }
@@ -121,7 +123,7 @@ QString MenuFolderInfo::uniqueMenuCaption(const QString &proposedCaption)
             return result;
         }
 
-        result = cap + QStringLiteral("-%1").arg(n);
+        result = cap + u"-%1"_s.arg(n);
     }
     return QString(); // Never reached
 }
@@ -148,7 +150,7 @@ QString MenuFolderInfo::uniqueItemCaption(const QString &proposedCaption, const 
             return result;
         }
 
-        result = cap + QStringLiteral("-%1").arg(n);
+        result = cap + u"-%1"_s.arg(n);
     }
     return QString(); // Never reached
 }

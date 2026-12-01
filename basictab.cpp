@@ -28,6 +28,8 @@
 #include "klinespellchecking.h"
 #include "menuinfo.h"
 
+using namespace Qt::StringLiterals;
+
 BasicTab::BasicTab(QWidget *parent)
     : KPageWidget(parent)
 {
@@ -484,9 +486,9 @@ void BasicTab::apply()
          *              - The list is "Gnome;KDE;", the user unchecks the box - should we keep Gnome?
          */
         if (_onlyShowInKdeCB->isChecked() && !onlyShowIn.contains(QLatin1String("KDE"))) {
-            onlyShowIn << QStringLiteral("KDE");
+            onlyShowIn << u"KDE"_s;
         } else if (!_onlyShowInKdeCB->isChecked() && onlyShowIn.contains(QLatin1String("KDE"))) {
-            onlyShowIn.removeAll(QStringLiteral("KDE"));
+            onlyShowIn.removeAll(u"KDE"_s);
         }
         if (onlyShowIn.isEmpty()) {
             dg.deleteEntry("OnlyShowIn");

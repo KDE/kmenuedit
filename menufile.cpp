@@ -17,23 +17,25 @@
 #include "kmenuedit_debug.h"
 #include <KLocalizedString>
 
-const QString MenuFile::MF_MENU = QStringLiteral("Menu");
-const QString MenuFile::MF_PUBLIC_ID = QStringLiteral("-//freedesktop//DTD Menu 1.0//EN");
-const QString MenuFile::MF_SYSTEM_ID = QStringLiteral("http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd");
-const QString MenuFile::MF_NAME = QStringLiteral("Name");
-const QString MenuFile::MF_INCLUDE = QStringLiteral("Include");
-const QString MenuFile::MF_EXCLUDE = QStringLiteral("Exclude");
-const QString MenuFile::MF_FILENAME = QStringLiteral("Filename");
-const QString MenuFile::MF_DELETED = QStringLiteral("Deleted");
-const QString MenuFile::MF_NOTDELETED = QStringLiteral("NotDeleted");
-const QString MenuFile::MF_MOVE = QStringLiteral("Move");
-const QString MenuFile::MF_OLD = QStringLiteral("Old");
-const QString MenuFile::MF_NEW = QStringLiteral("New");
-const QString MenuFile::MF_DIRECTORY = QStringLiteral("Directory");
-const QString MenuFile::MF_LAYOUT = QStringLiteral("Layout");
-const QString MenuFile::MF_MENUNAME = QStringLiteral("Menuname");
-const QString MenuFile::MF_SEPARATOR = QStringLiteral("Separator");
-const QString MenuFile::MF_MERGE = QStringLiteral("Merge");
+using namespace Qt::StringLiterals;
+
+const QString MenuFile::MF_MENU = u"Menu"_s;
+const QString MenuFile::MF_PUBLIC_ID = u"-//freedesktop//DTD Menu 1.0//EN"_s;
+const QString MenuFile::MF_SYSTEM_ID = u"http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd"_s;
+const QString MenuFile::MF_NAME = u"Name"_s;
+const QString MenuFile::MF_INCLUDE = u"Include"_s;
+const QString MenuFile::MF_EXCLUDE = u"Exclude"_s;
+const QString MenuFile::MF_FILENAME = u"Filename"_s;
+const QString MenuFile::MF_DELETED = u"Deleted"_s;
+const QString MenuFile::MF_NOTDELETED = u"NotDeleted"_s;
+const QString MenuFile::MF_MOVE = u"Move"_s;
+const QString MenuFile::MF_OLD = u"Old"_s;
+const QString MenuFile::MF_NEW = u"New"_s;
+const QString MenuFile::MF_DIRECTORY = u"Directory"_s;
+const QString MenuFile::MF_LAYOUT = u"Layout"_s;
+const QString MenuFile::MF_MENUNAME = u"Menuname"_s;
+const QString MenuFile::MF_SEPARATOR = u"Separator"_s;
+const QString MenuFile::MF_MERGE = u"Merge"_s;
 
 MenuFile::MenuFile(const QString &file)
     : m_fileName(file)
@@ -87,7 +89,7 @@ bool MenuFile::save()
     QFile file(m_fileName);
     // create directory if it doesn't exist
     QFileInfo info(file);
-    info.dir().mkpath(QStringLiteral("."));
+    info.dir().mkpath(u"."_s);
 
     if (!file.open(QIODevice::WriteOnly)) {
         qCWarning(KMENUEDIT_LOG) << "Could not write " << m_fileName;
@@ -180,7 +182,7 @@ static QString relativeToDesktopDirsLocation(const QString &file)
     const QString canonical = QFileInfo(file).canonicalFilePath();
     const QStringList dirs = QStandardPaths::standardLocations(QStandardPaths::GenericDataLocation);
     for (const QString &dir : dirs) {
-        const QString base = dir + QStringLiteral("/desktop-directories");
+        const QString base = dir + u"/desktop-directories"_s;
         if (canonical.startsWith(base)) {
             return canonical.mid(base.length() + 1);
         }
@@ -304,15 +306,15 @@ void MenuFile::setLayout(const QString &menuName, const QStringList &layout)
             layoutNode.appendChild(m_doc.createElement(MF_SEPARATOR));
         } else if (li == QLatin1String(":M")) {
             QDomElement mergeNode = m_doc.createElement(MF_MERGE);
-            mergeNode.setAttribute(QStringLiteral("type"), QStringLiteral("menus"));
+            mergeNode.setAttribute(u"type"_s, u"menus"_s);
             layoutNode.appendChild(mergeNode);
         } else if (li == QLatin1String(":F")) {
             QDomElement mergeNode = m_doc.createElement(MF_MERGE);
-            mergeNode.setAttribute(QStringLiteral("type"), QStringLiteral("files"));
+            mergeNode.setAttribute(u"type"_s, u"files"_s);
             layoutNode.appendChild(mergeNode);
         } else if (li == QLatin1String(":A")) {
             QDomElement mergeNode = m_doc.createElement(MF_MERGE);
-            mergeNode.setAttribute(QStringLiteral("type"), QStringLiteral("all"));
+            mergeNode.setAttribute(u"type"_s, u"all"_s);
             layoutNode.appendChild(mergeNode);
         } else if (li.endsWith(QLatin1Char('/'))) {
             QDomElement menuNode = m_doc.createElement(MF_MENUNAME);
@@ -433,7 +435,7 @@ QString MenuFile::uniqueMenuName(const QString &menuName, const QString &newMenu
         result.chop(1);
     }
 
-    static const QRegularExpression re(QStringLiteral("(.*)(?=-\\d+)"));
+    static const QRegularExpression re(u"(.*)(?=-\\d+)"_s);
     const QRegularExpressionMatch match = re.match(result);
     result = match.hasMatch() ? match.captured(1) : result;
 
@@ -447,7 +449,7 @@ QString MenuFile::uniqueMenuName(const QString &menuName, const QString &newMenu
         }
 
         result.truncate(trunc);
-        result.append(QStringLiteral("-%1/").arg(n));
+        result.append(u"-%1/"_s.arg(n));
     }
     return QString(); // Never reached
 }
@@ -506,7 +508,7 @@ bool MenuFile::performAllActions()
     const QStringList removed = m_removedEntries;
     m_removedEntries.clear();
     for (const QString &removedEntry : removed) {
-        addEntry(QStringLiteral("/.hidden/"), removedEntry);
+        addEntry(u"/.hidden/"_s, removedEntry);
     }
 
     m_removedEntries.clear();

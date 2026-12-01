@@ -8,10 +8,12 @@
 #include "configurationmanager.h"
 #include <KSharedConfig>
 
-const QString ConfigurationManager::GENERAL_CONFIG_GROUP = QStringLiteral("General");
-const QString ConfigurationManager::SHOW_MENU_BAR_PROPERTY_NAME = QStringLiteral("ShowMenuBar");
-const QString ConfigurationManager::SHOW_HIDDEN_ENTRIES_PROPERTY_NAME = QStringLiteral("ShowHidden");
-const QString ConfigurationManager::SPLITTER_SIZES_PROPERTY_NAME = QStringLiteral("SplitterSizes");
+using namespace Qt::StringLiterals;
+
+const QString ConfigurationManager::GENERAL_CONFIG_GROUP = u"General"_s;
+const QString ConfigurationManager::SHOW_MENU_BAR_PROPERTY_NAME = u"ShowMenuBar"_s;
+const QString ConfigurationManager::SHOW_HIDDEN_ENTRIES_PROPERTY_NAME = u"ShowHidden"_s;
+const QString ConfigurationManager::SPLITTER_SIZES_PROPERTY_NAME = u"SplitterSizes"_s;
 
 ConfigurationManager *ConfigurationManager::m_instance = nullptr;
 

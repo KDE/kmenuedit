@@ -16,6 +16,8 @@
 #include <KLocalizedString>
 #include <sonnet/configwidget.h>
 
+using namespace Qt::StringLiterals;
+
 PreferencesDialog::PreferencesDialog(QWidget *parent)
     : KPageDialog(parent)
 {
@@ -24,13 +26,13 @@ PreferencesDialog::PreferencesDialog(QWidget *parent)
 
     m_pageMisc = new MiscPage(this);
     KPageWidgetItem *page = new KPageWidgetItem(m_pageMisc, i18n("General options"));
-    page->setIcon(QIcon::fromTheme(QStringLiteral("kmenuedit")));
+    page->setIcon(QIcon::fromTheme(u"kmenuedit"_s));
     addPage(page);
 
     m_pageSpellChecking = new SpellCheckingPage(this);
     page = new KPageWidgetItem(m_pageSpellChecking, i18n("Spell Checking"));
     page->setHeader(i18n("Spell checking Options"));
-    page->setIcon(QIcon::fromTheme(QStringLiteral("tools-check-spelling")));
+    page->setIcon(QIcon::fromTheme(u"tools-check-spelling"_s));
     addPage(page);
 
     connect(button(QDialogButtonBox::Ok), &QPushButton::clicked, this, &PreferencesDialog::slotSave);
