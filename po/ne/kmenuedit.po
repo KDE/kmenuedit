@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-14 00:49+0000\n"
+"POT-Creation-Date: 2026-12-02 01:09+0000\n"
 "PO-Revision-Date: 2007-11-01 18:29+0545\n"
 "Last-Translator: Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -30,41 +30,41 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "lipak21@gmail.com,shyamkrishna_bal@yahoo.com"
 
-#: basictab.cpp:51
+#: basictab.cpp:53
 #, kde-format
 msgid "&Name:"
 msgstr "नाम:"
 
-#: basictab.cpp:60
+#: basictab.cpp:62
 #, fuzzy, kde-format
 #| msgid "&Username:"
 msgid "&Generic name:"
 msgstr "प्रयोगकर्ता नाम:"
 
-#: basictab.cpp:68
+#: basictab.cpp:70
 #, kde-format
 msgid "&Comment:"
 msgstr "टिप्पणी:"
 
-#: basictab.cpp:76
+#: basictab.cpp:78
 #, kde-format
 msgctxt "@label:textfield"
 msgid "Environment variables:"
 msgstr ""
 
-#: basictab.cpp:83
+#: basictab.cpp:85
 #, kde-format
 msgctxt "@label:textbox the name or path to a command-line program"
 msgid "Program:"
 msgstr ""
 
-#: basictab.cpp:90
+#: basictab.cpp:92
 #, kde-format
 msgctxt "@label:textfield"
 msgid "Command-line arguments:"
 msgstr ""
 
-#: basictab.cpp:94
+#: basictab.cpp:96
 #, kde-format
 msgid ""
 "Following the command, you can have several place holders which will be "
@@ -92,180 +92,180 @@ msgstr ""
 "%m - सानो-प्रतिमा\n"
 "%c - क्याप्सन"
 
-#: basictab.cpp:109
+#: basictab.cpp:111
 #, kde-format
 msgid "Enable &launch feedback"
 msgstr "सुरुआत पृष्ठपोषण सक्षम पार्नुहोस्"
 
-#: basictab.cpp:113
+#: basictab.cpp:115
 #, kde-format
 msgid "Only show when logged into a Plasma session"
 msgstr ""
 
-#: basictab.cpp:117
+#: basictab.cpp:119
 #, kde-format
 msgid "Hidden entry"
 msgstr ""
 
-#: basictab.cpp:129 preferencesdlg.cpp:63
+#: basictab.cpp:131 preferencesdlg.cpp:65
 #, kde-format
 msgid "General"
 msgstr ""
 
-#: basictab.cpp:142
+#: basictab.cpp:144
 #, kde-format
 msgid "&Work path:"
 msgstr "कार्य मार्ग:"
 
-#: basictab.cpp:155
+#: basictab.cpp:157
 #, kde-format
 msgid "Run in term&inal"
 msgstr "टर्मिनलमा चलाउनुहोस्"
 
-#: basictab.cpp:160
+#: basictab.cpp:162
 #, kde-format
 msgid "Terminal &options:"
 msgstr "टर्मिनल विकल्प:"
 
-#: basictab.cpp:175
+#: basictab.cpp:177
 #, kde-format
 msgid "&Run as a different user"
 msgstr "फरक प्रयोगकर्ताको रूपमा चलाउनुहोस्"
 
-#: basictab.cpp:180
+#: basictab.cpp:182
 #, kde-format
 msgid "&Username:"
 msgstr "प्रयोगकर्ता नाम:"
 
-#: basictab.cpp:195
+#: basictab.cpp:197
 #, kde-format
 msgid "Run using dedicated &graphics card"
 msgstr ""
 
-#: basictab.cpp:203
+#: basictab.cpp:205
 #, kde-format
 msgid "Current shortcut &key:"
 msgstr "हालको सर्टकट कुञ्जी:"
 
-#: basictab.cpp:214
+#: basictab.cpp:216
 #, kde-format
 msgid "Advanced"
 msgstr ""
 
-#: globalaccel.cpp:33
+#: globalaccel.cpp:35
 #, kde-format
 msgid "Launch %1"
 msgstr ""
 
-#: kmenuedit.cpp:67
+#: kmenuedit.cpp:69
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
 
-#: kmenuedit.cpp:70
+#: kmenuedit.cpp:72
 #, kde-format
 msgid "Hide menu bar"
 msgstr ""
 
-#: kmenuedit.cpp:119
+#: kmenuedit.cpp:121
 #, kde-format
 msgid "&New Submenu..."
 msgstr "नयाँ उपमेनु..."
 
-#: kmenuedit.cpp:123
+#: kmenuedit.cpp:125
 #, kde-format
 msgid "New &Item..."
 msgstr "नयाँ वस्तु..."
 
-#: kmenuedit.cpp:127
+#: kmenuedit.cpp:129
 #, kde-format
 msgid "New S&eparator"
 msgstr "नयाँ विभाजक"
 
-#: kmenuedit.cpp:133
+#: kmenuedit.cpp:135
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Location"
 msgstr ""
 
-#: kmenuedit.cpp:136
+#: kmenuedit.cpp:138
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Containing Folder"
 msgstr ""
 
-#: kmenuedit.cpp:139
+#: kmenuedit.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Properties"
 msgstr ""
 
-#: kmenuedit.cpp:143
+#: kmenuedit.cpp:145
 #, kde-format
 msgid "&New"
 msgstr ""
 
-#: kmenuedit.cpp:151
+#: kmenuedit.cpp:153
 #, kde-format
 msgid "&Sort"
 msgstr ""
 
-#: kmenuedit.cpp:155
+#: kmenuedit.cpp:157
 #, fuzzy, kde-format
 #| msgid "&Description:"
 msgid "&Sort Selection by Name"
 msgstr "वर्णन:"
 
-#: kmenuedit.cpp:158
+#: kmenuedit.cpp:160
 #, fuzzy, kde-format
 #| msgid "&Description:"
 msgid "&Sort Selection by Description"
 msgstr "वर्णन:"
 
-#: kmenuedit.cpp:162
+#: kmenuedit.cpp:164
 #, fuzzy, kde-format
 #| msgid "&Description:"
 msgid "&Sort All by Name"
 msgstr "वर्णन:"
 
-#: kmenuedit.cpp:165
+#: kmenuedit.cpp:167
 #, fuzzy, kde-format
 #| msgid "&Description:"
 msgid "&Sort All by Description"
 msgstr "वर्णन:"
 
-#: kmenuedit.cpp:171
+#: kmenuedit.cpp:173
 #, kde-format
 msgid "Move &Up"
 msgstr ""
 
-#: kmenuedit.cpp:174
+#: kmenuedit.cpp:176
 #, kde-format
 msgid "Move &Down"
 msgstr ""
 
-#: kmenuedit.cpp:182
+#: kmenuedit.cpp:184
 #, kde-format
 msgid "Restore to System Menu"
 msgstr ""
 
-#: kmenuedit.cpp:219
+#: kmenuedit.cpp:221
 #, kde-format
 msgid "Search..."
 msgstr ""
 
-#: kmenuedit.cpp:220
+#: kmenuedit.cpp:222
 #, kde-format
 msgid "Search through the list of applications below"
 msgstr ""
 
-#: kmenuedit.cpp:288
+#: kmenuedit.cpp:290
 #, kde-format
 msgid "&Delete"
 msgstr "मेट्नुहोस्"
 
-#: kmenuedit.cpp:313
+#: kmenuedit.cpp:315
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -274,7 +274,7 @@ msgstr ""
 "तपाईँले मेनुमा परिवर्तन गर्नुभयो ।\n"
 "तपाईँले परिवर्तनहरू बचत गर्न वा छोड्न चाहनुहुन्छ ?"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:317
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "मेनु परिवर्तनहरू बचत गर्नुहुन्छ ?"
@@ -309,127 +309,127 @@ msgstr "मुख्य उपकरणपट्टी"
 msgid "Hamburger Menu Toolbar"
 msgstr ""
 
-#: main.cpp:29 main.cpp:39 main.cpp:53
+#: main.cpp:31 main.cpp:41 main.cpp:55
 #, kde-format
 msgid "KDE Menu Editor"
 msgstr "केडीई मेनु सम्पादक"
 
-#: main.cpp:41
+#: main.cpp:43
 #, kde-format
 msgid "KDE menu editor"
 msgstr "केडीई मेनु सम्पादक"
 
-#: main.cpp:43
+#: main.cpp:45
 #, kde-format
 msgid "(C) 2000-2003, Waldo Bastian, Raffaele Sandrini, Matthias Elter"
 msgstr "(C) 2000-2003, वाल्डो बास्टियन, राफाइले सान्ड्रिनि, माथियस इल्टर"
 
-#: main.cpp:44
+#: main.cpp:46
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "वाल्डो बास्टियन"
 
-#: main.cpp:44
+#: main.cpp:46
 #, kde-format
 msgid "Maintainer"
 msgstr "मर्मतकर्ता"
 
-#: main.cpp:45
+#: main.cpp:47
 #, kde-format
 msgid "Raffaele Sandrini"
 msgstr "राफाइले सानड्रिनि"
 
-#: main.cpp:45
+#: main.cpp:47
 #, kde-format
 msgid "Previous Maintainer"
 msgstr "अघिल्लो मर्मतकर्ता"
 
-#: main.cpp:46
+#: main.cpp:48
 #, kde-format
 msgid "Matthias Elter"
 msgstr "माथियस इल्टर"
 
-#: main.cpp:46
+#: main.cpp:48
 #, kde-format
 msgid "Original Author"
 msgstr "मौलिक लेखक"
 
-#: main.cpp:47
+#: main.cpp:49
 #, kde-format
 msgid "Montel Laurent"
 msgstr ""
 
-#: main.cpp:56
+#: main.cpp:58
 #, kde-format
 msgid ""
 "Entry and/or menu to select, e.g. \"org.kde.dolphin.desktop\", \"Utilties/"
 "org.kde.kwrite.desktop\", \"Education/Mathematics\""
 msgstr ""
 
-#: menufile.cpp:94 menufile.cpp:105
+#: menufile.cpp:96 menufile.cpp:107
 #, kde-format
 msgid "Could not write to %1"
 msgstr "%1 मा लेख्न सकेन"
 
-#: preferencesdlg.cpp:26
+#: preferencesdlg.cpp:28
 #, fuzzy, kde-format
 #| msgid "Terminal &options:"
 msgid "General options"
 msgstr "टर्मिनल विकल्प:"
 
-#: preferencesdlg.cpp:31
+#: preferencesdlg.cpp:33
 #, kde-format
 msgid "Spell Checking"
 msgstr ""
 
-#: preferencesdlg.cpp:32
+#: preferencesdlg.cpp:34
 #, kde-format
 msgid "Spell checking Options"
 msgstr ""
 
-#: preferencesdlg.cpp:66
+#: preferencesdlg.cpp:68
 #, kde-format
 msgid "Show hidden entries"
 msgstr ""
 
-#: treeview.cpp:180
+#: treeview.cpp:182
 #, kde-format
 msgid " [Hidden]"
 msgstr " [लुकेको]"
 
-#: treeview.cpp:1040
+#: treeview.cpp:1041
 #, kde-format
 msgid "New Submenu"
 msgstr "नयाँ उपमेनु"
 
-#: treeview.cpp:1040
+#: treeview.cpp:1041
 #, kde-format
 msgid "Submenu name:"
 msgstr "उपमेनु नाम:"
 
-#: treeview.cpp:1107
+#: treeview.cpp:1108
 #, kde-format
 msgid "New Item"
 msgstr "नयाँ वस्तु"
 
-#: treeview.cpp:1107
+#: treeview.cpp:1108
 #, kde-format
 msgid "Item name:"
 msgstr "वस्तु नाम:"
 
-#: treeview.cpp:1810
+#: treeview.cpp:1811
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "तलका समस्याको कारण मेनु परिवर्तनहरू बचत गर्न सकेन:"
 
-#: treeview.cpp:1857
+#: treeview.cpp:1858
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
 "menus."
 msgstr ""
 
-#: treeview.cpp:1858
+#: treeview.cpp:1859
 #, kde-format
 msgctxt "@title:window"
 msgid "Restore Menu System"

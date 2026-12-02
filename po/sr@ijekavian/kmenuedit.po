@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-14 00:49+0000\n"
+"POT-Creation-Date: 2026-12-02 01:09+0000\n"
 "PO-Revision-Date: 2026-10-07 11:45+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -32,41 +32,41 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "toptan@kde.org.yu,caslav.ilic@gmx.net,nemhirsl@gmail.com"
 
-#: basictab.cpp:51
+#: basictab.cpp:53
 #, kde-format
 msgid "&Name:"
 msgstr "&Име:"
 
-#: basictab.cpp:60
+#: basictab.cpp:62
 #, kde-format
 msgid "&Generic name:"
 msgstr "&Генерички назив:"
 
-#: basictab.cpp:68
+#: basictab.cpp:70
 #, kde-format
 msgid "&Comment:"
 msgstr "&Коментар:"
 
-#: basictab.cpp:76
+#: basictab.cpp:78
 #, kde-format
 msgctxt "@label:textfield"
 msgid "Environment variables:"
 msgstr "Промјенљиве окружења:"
 
-#: basictab.cpp:83
+#: basictab.cpp:85
 #, kde-format
 msgctxt "@label:textbox the name or path to a command-line program"
 msgid "Program:"
 msgstr "Програм:"
 
-#: basictab.cpp:90
+#: basictab.cpp:92
 #, kde-format
 msgctxt "@label:textfield"
 msgid "Command-line arguments:"
 msgstr "Аргументи командне линије:"
 
 # rewrite-msgid: /caption/title/
-#: basictab.cpp:94
+#: basictab.cpp:96
 #, kde-format
 msgid ""
 "Following the command, you can have several place holders which will be "
@@ -95,177 +95,177 @@ msgstr ""
 "%m — мини‑иконица\n"
 "%c — наслов"
 
-#: basictab.cpp:109
+#: basictab.cpp:111
 #, kde-format
 msgid "Enable &launch feedback"
 msgstr "&Одзив при покретању"
 
-#: basictab.cpp:113
+#: basictab.cpp:115
 #, kde-format
 msgid "Only show when logged into a Plasma session"
 msgstr "Прикажи само у сесији Плазме"
 
-#: basictab.cpp:117
+#: basictab.cpp:119
 #, kde-format
 msgid "Hidden entry"
 msgstr "Скривена ставка"
 
-#: basictab.cpp:129 preferencesdlg.cpp:63
+#: basictab.cpp:131 preferencesdlg.cpp:65
 #, kde-format
 msgid "General"
 msgstr "Опште"
 
-#: basictab.cpp:142
+#: basictab.cpp:144
 #, kde-format
 msgid "&Work path:"
 msgstr "&Радна путања:"
 
-#: basictab.cpp:155
+#: basictab.cpp:157
 #, kde-format
 msgid "Run in term&inal"
 msgstr "Покрени у терм&иналу"
 
-#: basictab.cpp:160
+#: basictab.cpp:162
 #, kde-format
 msgid "Terminal &options:"
 msgstr "&Опције терминала:"
 
-#: basictab.cpp:175
+#: basictab.cpp:177
 #, kde-format
 msgid "&Run as a different user"
 msgstr "Покрени као &други корисник"
 
-#: basictab.cpp:180
+#: basictab.cpp:182
 #, kde-format
 msgid "&Username:"
 msgstr "&Корисник:"
 
-#: basictab.cpp:195
+#: basictab.cpp:197
 #, kde-format
 msgid "Run using dedicated &graphics card"
 msgstr "Покрени преко намјенске &графичке карте"
 
-#: basictab.cpp:203
+#: basictab.cpp:205
 #, kde-format
 msgid "Current shortcut &key:"
 msgstr "&Тренутни тастер пречице:"
 
-#: basictab.cpp:214
+#: basictab.cpp:216
 #, kde-format
 msgid "Advanced"
 msgstr "Напредно"
 
-#: globalaccel.cpp:33
+#: globalaccel.cpp:35
 #, kde-format
 msgid "Launch %1"
 msgstr "Покрени %1|/|Покрени $[аку %1]"
 
-#: kmenuedit.cpp:67
+#: kmenuedit.cpp:69
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
 "Ово ће потпуно сакрити траку менија. Можете је вратити притиском на %1."
 
-#: kmenuedit.cpp:70
+#: kmenuedit.cpp:72
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Сакривање траке менија"
 
-#: kmenuedit.cpp:119
+#: kmenuedit.cpp:121
 #, kde-format
 msgid "&New Submenu..."
 msgstr "Нови &подмени..."
 
-#: kmenuedit.cpp:123
+#: kmenuedit.cpp:125
 #, kde-format
 msgid "New &Item..."
 msgstr "Нова с&тавка..."
 
-#: kmenuedit.cpp:127
+#: kmenuedit.cpp:129
 #, kde-format
 msgid "New S&eparator"
 msgstr "Нови &раздвајач"
 
-#: kmenuedit.cpp:133
+#: kmenuedit.cpp:135
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Location"
 msgstr "Копирај локацију"
 
-#: kmenuedit.cpp:136
+#: kmenuedit.cpp:138
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Containing Folder"
 msgstr "&Отвори обухватајућу фасциклу"
 
-#: kmenuedit.cpp:139
+#: kmenuedit.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Properties"
 msgstr "Својства"
 
-#: kmenuedit.cpp:143
+#: kmenuedit.cpp:145
 #, kde-format
 msgid "&New"
 msgstr "&Ново"
 
-#: kmenuedit.cpp:151
+#: kmenuedit.cpp:153
 #, kde-format
 msgid "&Sort"
 msgstr "&Поређај"
 
-#: kmenuedit.cpp:155
+#: kmenuedit.cpp:157
 #, kde-format
 msgid "&Sort Selection by Name"
 msgstr "&Поређај избор по имену"
 
-#: kmenuedit.cpp:158
+#: kmenuedit.cpp:160
 #, kde-format
 msgid "&Sort Selection by Description"
 msgstr "&Поређај избор по опису"
 
-#: kmenuedit.cpp:162
+#: kmenuedit.cpp:164
 #, kde-format
 msgid "&Sort All by Name"
 msgstr "&Поређај све по имену"
 
-#: kmenuedit.cpp:165
+#: kmenuedit.cpp:167
 #, kde-format
 msgid "&Sort All by Description"
 msgstr "&Поређај све по опису"
 
-#: kmenuedit.cpp:171
+#: kmenuedit.cpp:173
 #, kde-format
 msgid "Move &Up"
 msgstr "Помјери на&горе"
 
-#: kmenuedit.cpp:174
+#: kmenuedit.cpp:176
 #, kde-format
 msgid "Move &Down"
 msgstr "Помјери на&доље"
 
-#: kmenuedit.cpp:182
+#: kmenuedit.cpp:184
 #, kde-format
 msgid "Restore to System Menu"
 msgstr "Врати на системски мени"
 
-#: kmenuedit.cpp:219
+#: kmenuedit.cpp:221
 #, kde-format
 msgid "Search..."
 msgstr "Тражи..."
 
-#: kmenuedit.cpp:220
+#: kmenuedit.cpp:222
 #, kde-format
 msgid "Search through the list of applications below"
 msgstr "Претражи списак програма испод"
 
-#: kmenuedit.cpp:288
+#: kmenuedit.cpp:290
 #, kde-format
 msgid "&Delete"
 msgstr "&Обриши"
 
-#: kmenuedit.cpp:313
+#: kmenuedit.cpp:315
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -274,7 +274,7 @@ msgstr ""
 "Начинили сте измјене у менију.\n"
 "Желите ли да их сачувате или одбаците?"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:317
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "Сачувати измјене менија?"
@@ -309,12 +309,12 @@ msgstr "Главна трака"
 msgid "Hamburger Menu Toolbar"
 msgstr "Трака алатки са хамбургер менијем"
 
-#: main.cpp:29 main.cpp:39 main.cpp:53
+#: main.cpp:31 main.cpp:41 main.cpp:55
 #, kde-format
 msgid "KDE Menu Editor"
 msgstr "Уређивач К‑менија"
 
-#: main.cpp:41
+#: main.cpp:43
 #, kde-format
 msgid "KDE menu editor"
 msgstr ""
@@ -323,47 +323,47 @@ msgstr ""
 "           аку 'Уређивач К‑менија'\n"
 "]"
 
-#: main.cpp:43
+#: main.cpp:45
 #, kde-format
 msgid "(C) 2000-2003, Waldo Bastian, Raffaele Sandrini, Matthias Elter"
 msgstr "© 2000-2003, Валдо Бастијан, Рафаеле Сандрини, Матијас Елтер"
 
-#: main.cpp:44
+#: main.cpp:46
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Валдо Бастијан"
 
-#: main.cpp:44
+#: main.cpp:46
 #, kde-format
 msgid "Maintainer"
 msgstr "одржавалац"
 
-#: main.cpp:45
+#: main.cpp:47
 #, kde-format
 msgid "Raffaele Sandrini"
 msgstr "Рафаеле Сандрини"
 
-#: main.cpp:45
+#: main.cpp:47
 #, kde-format
 msgid "Previous Maintainer"
 msgstr "претходни одржавалац"
 
-#: main.cpp:46
+#: main.cpp:48
 #, kde-format
 msgid "Matthias Elter"
 msgstr "Матијас Елтер"
 
-#: main.cpp:46
+#: main.cpp:48
 #, kde-format
 msgid "Original Author"
 msgstr "првобитни аутор"
 
-#: main.cpp:47
+#: main.cpp:49
 #, kde-format
 msgid "Montel Laurent"
 msgstr "Лорен Монтел"
 
-#: main.cpp:56
+#: main.cpp:58
 #, kde-format
 msgid ""
 "Entry and/or menu to select, e.g. \"org.kde.dolphin.desktop\", \"Utilties/"
@@ -372,62 +372,62 @@ msgstr ""
 "Ставка и/или мени које треба изабрати, нпр. „org.kde.dolphin.desktop“, "
 "„Utilties/org.kde.kwrite.desktop“, „Education/Mathematics“"
 
-#: menufile.cpp:94 menufile.cpp:105
+#: menufile.cpp:96 menufile.cpp:107
 #, kde-format
 msgid "Could not write to %1"
 msgstr "Не могу да пишем у %1"
 
-#: preferencesdlg.cpp:26
+#: preferencesdlg.cpp:28
 #, kde-format
 msgid "General options"
 msgstr "Опште опције"
 
-#: preferencesdlg.cpp:31
+#: preferencesdlg.cpp:33
 #, kde-format
 msgid "Spell Checking"
 msgstr "Провјера правописа"
 
-#: preferencesdlg.cpp:32
+#: preferencesdlg.cpp:34
 #, kde-format
 msgid "Spell checking Options"
 msgstr "Опције провјере правописа"
 
-#: preferencesdlg.cpp:66
+#: preferencesdlg.cpp:68
 #, kde-format
 msgid "Show hidden entries"
 msgstr "Прикажи скривене ставке"
 
-#: treeview.cpp:180
+#: treeview.cpp:182
 #, kde-format
 msgid " [Hidden]"
 msgstr " [скривено]"
 
-#: treeview.cpp:1040
+#: treeview.cpp:1041
 #, kde-format
 msgid "New Submenu"
 msgstr "Нови подмени"
 
-#: treeview.cpp:1040
+#: treeview.cpp:1041
 #, kde-format
 msgid "Submenu name:"
 msgstr "Име подменија:"
 
-#: treeview.cpp:1107
+#: treeview.cpp:1108
 #, kde-format
 msgid "New Item"
 msgstr "Нова ставка"
 
-#: treeview.cpp:1107
+#: treeview.cpp:1108
 #, kde-format
 msgid "Item name:"
 msgstr "Име ставке:"
 
-#: treeview.cpp:1810
+#: treeview.cpp:1811
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "Измјене менија не могу се сачувати из сљедећег разлога:"
 
-#: treeview.cpp:1857
+#: treeview.cpp:1858
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
@@ -436,7 +436,7 @@ msgstr ""
 "Желите ли да повратите системски мени? УПОЗОРЕЊЕ: Ово уклања све посебно "
 "додате меније."
 
-#: treeview.cpp:1858
+#: treeview.cpp:1859
 #, kde-format
 msgctxt "@title:window"
 msgid "Restore Menu System"
