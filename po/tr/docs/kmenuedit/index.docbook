@@ -404,7 +404,7 @@
 <para
 >Komut, <envar
 >PATH</envar
-> değişkeninizde olmalıdır veya yürütülebilire olan tam yolu belirtmelisiniz. Bir uygulamanın yürütülebilirinin adını bilmiyorsanız desktop dosyasını aramak ve Exec alanındaki diziyi buraya komut olarak girmek için <userinput
+> değişkeninizde olmalıdır veya yürütülebilire olan tam yolu belirtmelisiniz. Bir uygulamanın yürütülebilirinin adını bilmiyorsanız desktop dosyasını aramak ve Exec alanındaki dizgeyi buraya komut olarak girmek için <userinput
 ><command
 >locate</command
 ></userinput
