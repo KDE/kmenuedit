@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit-gu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2008-11-29 23:36+0530\n"
 "Last-Translator: Kartik Mistry <kartik.mistry@gmail.com>\n"
 "Language-Team: Gujarati <kde-i18n-doc@kde.org>\n"
@@ -363,7 +363,7 @@ msgid ""
 "org.kde.kwrite.desktop\", \"Education/Mathematics\""
 msgstr ""
 
-#: menufile.cpp:96 menufile.cpp:107
+#: menufile.cpp:97 menufile.cpp:108
 #, kde-format
 msgid "Could not write to %1"
 msgstr "%1 પર લખી શકાતું નથી"
@@ -414,12 +414,12 @@ msgstr "નવી વસ્તુ"
 msgid "Item name:"
 msgstr "વસ્તુ નામ:"
 
-#: treeview.cpp:1811
+#: treeview.cpp:1817
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "નીચેનાં કારણસર મેનુ ફેરફારો સંગ્રહ કરી શકાયા નહી:"
 
-#: treeview.cpp:1858
+#: treeview.cpp:1864
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
@@ -427,7 +427,7 @@ msgid ""
 msgstr ""
 "શું તમે સિસ્ટમ મેનુ પાછું લાવવા માંગો છો? ચેતવણી: આ તમે ગોઠવેલ બધાં મેનુઓ દૂર કરી નાખશે."
 
-#: treeview.cpp:1859
+#: treeview.cpp:1865
 #, fuzzy, kde-format
 #| msgid "Restore to System Menu"
 msgctxt "@title:window"

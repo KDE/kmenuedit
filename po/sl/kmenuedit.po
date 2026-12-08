@@ -1,7 +1,7 @@
 # Translation of kmenuedit.po to Slovenian
 # KMENUEDIT translation to Slovenian language
 # Copyright (C) 2001, 2003, 2004, 2005 Free Software Foundation, Inc.
-# $Id: kmenuedit.po 1755015 2026-12-02 01:52:23Z scripty $
+# $Id: kmenuedit.po 1755335 2026-12-08 01:48:34Z scripty $
 # $Source$
 #
 # Roman Maurer <roman.maurer@amis.net>, 2000.
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2025-07-08 06:47+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -374,7 +374,7 @@ msgstr ""
 "Vnos in/ali meni za izbiro, npr. \"org.kde.dolphin.desktop\", \"Pripomočki/"
 "org.kde.kwrite.desktop\", \"Izobraževanje/Matematika\""
 
-#: menufile.cpp:96 menufile.cpp:107
+#: menufile.cpp:97 menufile.cpp:108
 #, kde-format
 msgid "Could not write to %1"
 msgstr "Ni bilo mogoče pisati v %1"
@@ -424,12 +424,12 @@ msgstr "Nov predmet"
 msgid "Item name:"
 msgstr "Ime predmeta:"
 
-#: treeview.cpp:1811
+#: treeview.cpp:1817
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "Spremembe menija niso bile shranjene zaradi naslednje težave:"
 
-#: treeview.cpp:1858
+#: treeview.cpp:1864
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
@@ -438,7 +438,7 @@ msgstr ""
 "Ali želite obnoviti sistemski meni? Opozorilo: to bo odstranilo vse menije "
 "po meri."
 
-#: treeview.cpp:1859
+#: treeview.cpp:1865
 #, kde-format
 msgctxt "@title:window"
 msgid "Restore Menu System"

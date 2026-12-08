@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2010-03-27 23:01+0700\n"
 "Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -365,7 +365,7 @@ msgid ""
 "org.kde.kwrite.desktop\", \"Education/Mathematics\""
 msgstr ""
 
-#: menufile.cpp:96 menufile.cpp:107
+#: menufile.cpp:97 menufile.cpp:108
 #, kde-format
 msgid "Could not write to %1"
 msgstr "ไม่สามารถเขียนไปยัง %1 ได้"
@@ -416,12 +416,12 @@ msgstr "สร้างรายการใหม่"
 msgid "Item name:"
 msgstr "ชื่อรายการ:"
 
-#: treeview.cpp:1811
+#: treeview.cpp:1817
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "ไม่สามารถจัดเก็บความเปลี่ยนแปลงของเมนูได้ เนื่องจากเกิดข้อผิดพลาดต่อไปนี้:"
 
-#: treeview.cpp:1858
+#: treeview.cpp:1864
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
@@ -430,7 +430,7 @@ msgstr ""
 "คุณต้องการจะเรียกคืนเมนูของระบบกลับเป็นค่าปริยายใช่หรือไม่ ? หากใช่ "
 "เมนูที่คุณได้กำหนดเองจะถูกลบออกทั้งหมด"
 
-#: treeview.cpp:1859
+#: treeview.cpp:1865
 #, fuzzy, kde-format
 #| msgid "Restore to System Menu"
 msgctxt "@title:window"
