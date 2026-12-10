@@ -100,7 +100,6 @@ target_link_libraries(kmenuedit
     KF6::GlobalAccel
     KF6::I18n
     KF6::IconThemes
-    KF6::KIOCore
     KF6::KIOWidgets
     KF6::ItemViews
     KF6::SonnetCore
