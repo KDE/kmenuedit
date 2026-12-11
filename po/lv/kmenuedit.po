@@ -82,11 +82,11 @@ msgid ""
 "%m - the mini-icon\n"
 "%c - the caption"
 msgstr ""
-"Atdalot ar komatiem, varat rakstīt vairākus vietturus, kas pēc programmas "
-"palaišanas tiks aizvietoti ar reālajām vērtībām:\n"
+"Aiz komandas varat norādīt vairākus vietturus, kas pēc programmas palaišanas "
+"tiks aizvietoti ar reālajām vērtībām:\n"
 "%f — vienas datnes nosaukums\n"
-"%F — datņu saraksts. Lietojiet programmām, kas var darboties ar "
-"vairākāmlokālām datnēm vienlaicīgi\n"
+"%F — datņu saraksts. Lietojiet programmām, kas var darboties ar vairākām "
+"lokālām datnēm vienlaicīgi\n"
 "%u — viens URL\n"
 "%U — URL saraksts\n"
 "%d — atveramās datnes mape\n"
@@ -98,7 +98,7 @@ msgstr ""
 #: basictab.cpp:111
 #, kde-format
 msgid "Enable &launch feedback"
-msgstr "Ieslēgt pa&laišanas informāciju"
+msgstr "Ieslēgt pa&laišanas animāciju"
 
 #: basictab.cpp:115
 #, kde-format
@@ -143,7 +143,7 @@ msgstr "&Lietotājvārds:"
 #: basictab.cpp:197
 #, kde-format
 msgid "Run using dedicated &graphics card"
-msgstr "Palaist ar &grafikas karti"
+msgstr "Palaist ar atsevišķo &grafikas karti"
 
 #: basictab.cpp:205
 #, kde-format
@@ -249,7 +249,7 @@ msgstr "Pārvietot &lejup"
 #: kmenuedit.cpp:184
 #, kde-format
 msgid "Restore to System Menu"
-msgstr "Atjaunot sistēmas izvēlnē"
+msgstr "Atjaunot sistēmas izvēlni"
 
 #: kmenuedit.cpp:221
 #, kde-format
@@ -353,7 +353,7 @@ msgstr "Matthias Elter"
 #: main.cpp:48
 #, kde-format
 msgid "Original Author"
-msgstr "Oriģināla autors"
+msgstr "Sākotnējais autors"
 
 #: main.cpp:49
 #, kde-format
