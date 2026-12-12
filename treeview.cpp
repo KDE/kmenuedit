@@ -70,12 +70,6 @@ protected:
         QPainter p(this);
         // Draw Separator
         int h = (height() / 2) - 1;
-        //        if (isSelected()) {
-        //            p->setPen( palette().color( QPalette::HighlightedText ) );
-        //        } else {
-        //            p->setPen( palette().color( QPalette::Text ) );
-        //        }
-
         p.drawLine(2, h, width() - 4, h);
     }
 };

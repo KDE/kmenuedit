@@ -138,8 +138,6 @@ public:
 
     void load();
 
-    // virtual void paintCell(QPainter * p, const QColorGroup & cg, int column, int width, int align);
-
 private:
     void update();
 
