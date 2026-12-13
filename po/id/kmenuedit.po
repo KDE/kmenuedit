@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2022-09-27 15:38+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://matrix.to/#/#i18n_kde_id:matrix.org\n"
@@ -261,12 +261,12 @@ msgstr "Cari..."
 msgid "Search through the list of applications below"
 msgstr "Cari melalui daftar bagian bawah aplikasi"
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "&Hapus"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -275,7 +275,7 @@ msgstr ""
 "Kamu telah melakukan perubahan terhadap menu.\n"
 "Apakah kamu ingin menyimpan perubahan atau membuangnya?"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "Simpan perubahan?"

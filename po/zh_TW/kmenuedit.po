@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2025-08-08 01:40+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -255,12 +255,12 @@ msgstr "搜尋…"
 msgid "Search through the list of applications below"
 msgstr "在底下的應用程式列表搜尋"
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "刪除(&D)"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -269,7 +269,7 @@ msgstr ""
 "您已經對選單做了變更。\n"
 "您想要儲存變更或是放棄它們？"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "是否儲存選單變更？"

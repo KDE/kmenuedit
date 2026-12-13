@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2010-03-27 23:01+0700\n"
 "Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -259,12 +259,12 @@ msgstr ""
 msgid "Search through the list of applications below"
 msgstr ""
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "&ลบทิ้ง"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -273,7 +273,7 @@ msgstr ""
 "คุณได้ทำการเปลี่ยนแปลงเมนู\n"
 "ต้องการจะจัดเก็บความเปลี่ยนแปลงก่อนหรือไม่ หรือจะยกเลิกมัน ?"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "บันทึกการเปลี่ยนแปลงของเมนูหรือไม่ ?"

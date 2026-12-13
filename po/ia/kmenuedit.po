@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2025-09-02 17:56+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -256,12 +256,12 @@ msgstr "Cerca..."
 msgid "Search through the list of applications below"
 msgstr "Cerca per lelista de applicationes a basso"
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "&Dele"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -270,7 +270,7 @@ msgstr ""
 "Tu faceva modificationes al menu.\n"
 "Tu vole salvar le modificationes  o refusar los?"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "Salva modificationes de menu?"

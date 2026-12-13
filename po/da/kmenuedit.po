@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2021-09-09 21:51+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -260,12 +260,12 @@ msgstr "Søg..."
 msgid "Search through the list of applications below"
 msgstr "Gennemsøg listen over programmer nedenfor"
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "&Slet"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -274,7 +274,7 @@ msgstr ""
 "Du har lavet ændringer i menuen.\n"
 "Vil du gemme dem eller kassere dem?"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "Gem menuændringer?"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2009-04-09 14:51+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -259,12 +259,12 @@ msgstr ""
 msgid "Search through the list of applications below"
 msgstr ""
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "លុប"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -273,7 +273,7 @@ msgstr ""
 "អ្នក​បាន​ធ្វើ​ការ​ផ្លាស់ប្ដូរ​ម៉ឺនុយ ។\n"
 "តើ​អ្នក​ចង់​រក្សា​ទុក​ការ​ផ្លាស់ប្ដូរ ឬ​មិន​រក្សា​ទុក​ពួក​វា?"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "រក្សា​ទុក​ការ​ផ្លាស់ប្ដូរ​ម៉ឺនុយ?"

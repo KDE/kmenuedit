@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2007-09-10 22:19+0530\n"
 "Last-Translator: Mahesh <mahesh@pal.ece.iisc.ernet.in>\n"
 "Language-Team:  <en@li.org>\n"
@@ -258,12 +258,12 @@ msgstr ""
 msgid "Search through the list of applications below"
 msgstr ""
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "ಅಳಿ(&ಸ)ಸು"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -272,7 +272,7 @@ msgstr ""
 "ನೀವು ಪರಿವಿಡಿಯಲ್ಲಿ ಬದಲಾವಣೆಗಳನ್ನು ಮಾಡಿದ್ದೀರಿ.\n"
 "ಇವನ್ನು ನೀವು ಉಳಿಸಲು ಬಯಸುತ್ತೀರೋ ತಿರಸ್ಕರಿಸಲು ಬಯಸುತ್ತೀರೋ?"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "ಪರಿವಿಡಿಯ ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಲೇ?"

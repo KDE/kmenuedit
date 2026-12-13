@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2024-12-29 23:07+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -255,12 +255,12 @@ msgstr "अन्वेषण..."
 msgid "Search through the list of applications below"
 msgstr "अधोलिखितानां अनुप्रयोगानाम् सूचीतः अन्वेषणं कुर्वन्तु"
 
-#: kmenuedit.cpp:290
+#: kmenuedit.cpp:288
 #, kde-format
 msgid "&Delete"
 msgstr "&विलोपयतु"
 
-#: kmenuedit.cpp:315
+#: kmenuedit.cpp:313
 #, kde-format
 msgid ""
 "You have made changes to the menu.\n"
@@ -269,7 +269,7 @@ msgstr ""
 "भवता विकल्पसूचि मध्ये परिवर्तनं कृतम् अस्ति ।\n"
 "परिवर्तनं रक्षितुम् इच्छति वा परित्यक्तुं वा इच्छति वा?"
 
-#: kmenuedit.cpp:317
+#: kmenuedit.cpp:315
 #, kde-format
 msgid "Save Menu Changes?"
 msgstr "विकल्पसूचि परिवर्तनं रक्षतु?"
