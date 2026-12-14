@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2025-07-28 18:22+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -391,37 +391,37 @@ msgstr "Alternativ för stavningskontroll"
 msgid "Show hidden entries"
 msgstr "Visa dolda alternativ"
 
-#: treeview.cpp:182
+#: treeview.cpp:176
 #, kde-format
 msgid " [Hidden]"
 msgstr " [Dold]"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "New Submenu"
 msgstr "Ny undermeny"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "Submenu name:"
 msgstr "Undermenys namn:"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "New Item"
 msgstr "Ny post"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "Item name:"
 msgstr "Postnamn:"
 
-#: treeview.cpp:1817
+#: treeview.cpp:1811
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "Menyändringar kunde inte sparas på grund av följande problem:"
 
-#: treeview.cpp:1864
+#: treeview.cpp:1858
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
@@ -429,7 +429,7 @@ msgid ""
 msgstr ""
 "Vill du återställa systemmenyn? Varning: Detta tar bort alla egna menyer."
 
-#: treeview.cpp:1865
+#: treeview.cpp:1859
 #, kde-format
 msgctxt "@title:window"
 msgid "Restore Menu System"

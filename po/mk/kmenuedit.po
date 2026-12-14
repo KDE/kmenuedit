@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2009-06-21 21:06+0200\n"
 "Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>\n"
 "Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>\n"
@@ -393,37 +393,37 @@ msgstr "Опции за проверка на правопис"
 msgid "Show hidden entries"
 msgstr "Прикажи скриени елементи"
 
-#: treeview.cpp:182
+#: treeview.cpp:176
 #, kde-format
 msgid " [Hidden]"
 msgstr " [Скриен]"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "New Submenu"
 msgstr "Ново подмени"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "Submenu name:"
 msgstr "Име на подменито:"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "New Item"
 msgstr "Нов елемент"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "Item name:"
 msgstr "Име на елементот:"
 
-#: treeview.cpp:1817
+#: treeview.cpp:1811
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "Измените во менито не можеа да се зачуваат поради следниот проблем:"
 
-#: treeview.cpp:1864
+#: treeview.cpp:1858
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
@@ -432,7 +432,7 @@ msgstr ""
 "Дали сакате да го вратите назад системското мени? Внимание: ова ќе ги "
 "отстрани сите сопствени менија."
 
-#: treeview.cpp:1865
+#: treeview.cpp:1859
 #, fuzzy, kde-format
 #| msgid "Restore to System Menu"
 msgctxt "@title:window"

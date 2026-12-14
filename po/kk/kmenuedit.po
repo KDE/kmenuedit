@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2013-09-15 05:14+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -392,37 +392,37 @@ msgstr "Емле тексеру параметрлері"
 msgid "Show hidden entries"
 msgstr "Жасырындары көрсетілсін"
 
-#: treeview.cpp:182
+#: treeview.cpp:176
 #, kde-format
 msgid " [Hidden]"
 msgstr " [Жасырын]"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "New Submenu"
 msgstr "Жаңа бағыныңқы мәзірі"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "Submenu name:"
 msgstr "Бағыныңқы мәзірдің атауы:"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "New Item"
 msgstr "Жаңа элемент"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "Item name:"
 msgstr "Әлементтің атауы:"
 
-#: treeview.cpp:1817
+#: treeview.cpp:1811
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "Мәзірдің өзгерістері сақталмайды, себебі:"
 
-#: treeview.cpp:1864
+#: treeview.cpp:1858
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
@@ -430,7 +430,7 @@ msgid ""
 msgstr ""
 "Жүйелік мәзірін қалпына қайтармақсыз ба? Барлық өзіндік мәзірлер жоғалады."
 
-#: treeview.cpp:1865
+#: treeview.cpp:1859
 #, fuzzy, kde-format
 #| msgid "Restore to System Menu"
 msgctxt "@title:window"

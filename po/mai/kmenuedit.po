@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2010-01-29 15:55+0530\n"
 "Last-Translator: Rajesh Ranjan <rajesh672@gmail.com>\n"
 "Language-Team: Maithili <maithili.sf.net>\n"
@@ -384,44 +384,44 @@ msgstr "वर्तनी जाँच क' लेल विकल्प"
 msgid "Show hidden entries"
 msgstr "छुपी प्रविष्टि देखाउ"
 
-#: treeview.cpp:182
+#: treeview.cpp:176
 #, kde-format
 msgid " [Hidden]"
 msgstr "(छुपल)"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "New Submenu"
 msgstr "नव उपमेनू"
 
-#: treeview.cpp:1041
+#: treeview.cpp:1035
 #, kde-format
 msgid "Submenu name:"
 msgstr "उपमेनू नामः"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "New Item"
 msgstr "नव वस्तु"
 
-#: treeview.cpp:1108
+#: treeview.cpp:1102
 #, kde-format
 msgid "Item name:"
 msgstr "वस्तु क' नामः"
 
-#: treeview.cpp:1817
+#: treeview.cpp:1811
 #, kde-format
 msgid "Menu changes could not be saved because of the following problem:"
 msgstr "निम्न कारणसँ मेनू परिवर्तनकेँ सहेजल नहि जाए सकल:"
 
-#: treeview.cpp:1864
+#: treeview.cpp:1858
 #, kde-format
 msgid ""
 "Do you want to restore the system menu? Warning: This will remove all custom "
 "menus."
 msgstr ""
 
-#: treeview.cpp:1865
+#: treeview.cpp:1859
 #, fuzzy, kde-format
 #| msgid "Restore to System Menu"
 msgctxt "@title:window"
