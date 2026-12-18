@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2025-08-21 12:58+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -113,7 +114,7 @@ msgstr "Slēpts ieraksts"
 #: basictab.cpp:131 preferencesdlg.cpp:65
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: basictab.cpp:144
 #, kde-format
@@ -153,7 +154,7 @@ msgstr "Esošais saīsnes &taustiņš:"
 #: basictab.cpp:216
 #, kde-format
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: globalaccel.cpp:35
 #, kde-format
@@ -377,7 +378,7 @@ msgstr "Nevar rakstīt uz „%1“"
 #: preferencesdlg.cpp:28
 #, kde-format
 msgid "General options"
-msgstr "Pamata opcijas"
+msgstr "Vispārīgās opcijas"
 
 #: preferencesdlg.cpp:33
 #, kde-format
