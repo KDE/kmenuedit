@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: kmenuedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -104,7 +104,7 @@ msgstr "Ieslēgt pa&laišanas animāciju"
 #: basictab.cpp:115
 #, kde-format
 msgid "Only show when logged into a Plasma session"
-msgstr "Rādīt tikai pēc ierakstīšanās „Plasma“ sesijā"
+msgstr "Rādīt tikai pēc pierakstīšanās „Plasma“ sesijā"
 
 #: basictab.cpp:119
 #, kde-format
@@ -260,7 +260,7 @@ msgstr "Meklēt..."
 #: kmenuedit.cpp:222
 #, kde-format
 msgid "Search through the list of applications below"
-msgstr "Meklēt programmu sarakstā"
+msgstr "Meklēt lietotņu sarakstā"
 
 #: kmenuedit.cpp:288
 #, kde-format
@@ -473,7 +473,6 @@ msgstr "Izvēlnes sistēmas atjaunošana"
 #~ msgstr "&Novietot sistēmas ikonu joslā"
 
 #, fuzzy
-#~| msgid "&Name:"
 #~ msgid "&Name"
 #~ msgstr "&Nosaukums:"
 
